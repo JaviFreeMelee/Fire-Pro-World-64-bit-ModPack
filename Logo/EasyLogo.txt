@@ -1,7 +1,0 @@
-For Promotions:
-<PROMOTION SHORT NAME>.png
-For example, if your promotion's short name was FCCW, the easy logo file would have to be named FCCW.png
-
-For Stables:
-<PROMOTION SHORT NAME>_<STABLE SHORT NAME>.png
-For example, if your stable was named Heels and in the FCCW promotion, the easy logo file would have to be named FCCW_Heels.png
