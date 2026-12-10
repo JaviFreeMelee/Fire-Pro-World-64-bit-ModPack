@@ -1,0 +1,9 @@
+Put wrestler's theme files in this directory for use with Easy Theme.
+
+The mp3 files can be named in the following ways:
+By wrestler name: Hulk Hogan.mp3
+By wrestler ID: 10000.mp3
+
+If using wrestler name, ALL edits using that name will use that mp3. If using WrestlerID, only the wrestler with that ID will use that theme.
+
+To find a wrestler's ID, see the Wrestler IDs form in the PWGR Window.
